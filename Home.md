@@ -8,5 +8,5 @@ For details on how to use the Liberty assetManager command to install features (
 
 For all things Liberty related, have a look at [wasdev.net](http://wasdev.net)
 
-# More topics
+## More topics
 * [Developing LARS in Eclipse](./Developing LARS in Eclipse)
