@@ -1,4 +1,4 @@
-Welcome to the LARS wiki!
+# Welcome to the LARS wiki!
 
 LARS (Liberty Asset Repository Service) is repository for assets that can be installed into a WebSphere Liberty Profile application server.
 
