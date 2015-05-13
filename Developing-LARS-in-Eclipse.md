@@ -11,7 +11,7 @@ using Eclipse Luna SR1a (4.4.1a).
 * Install the Liberty Profile Developer Tools into Eclipse. You can find the Install button on this page: https://developer.ibm.com/wasdev/downloads/liberty-profile-using-eclipse/
 
 * Import the LARS projects into Eclipse: 
-  * File -> Import -> Grade -> Gradle Project
+  * File -> Import -> Gradle -> Gradle Project
   * Give the root directory of your tool.lars source tree
   * Click Build Model
   * Select the root project (tool.lars) in the resulting tree to select all projects
