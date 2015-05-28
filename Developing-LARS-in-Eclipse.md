@@ -53,3 +53,13 @@ using Eclipse Luna SR1a (4.4.1a).
   * In the Servers view, right click your server and then click Start
 
 Assuming all of this worked, you should be able to point a web browser to http://localhost:9080/ma/v1/assets to verify that the application is running. Any changes that you make to the source code in the server project should be automatically picked up and pushed to the application running on the server.
+
+## Running the cli-client unit tests in cli-client/src/test/java
+
+If you are using the IBM JVM then a little extra work is required to make them work because they use the JMockit library. You need to edit the VM arguments to add the JMockit Java agent as follows:
+
+Run -> Run Configurations -> <the test class> -> Arguments -> VM arguments
+
+Add the following:
+
+-javaagent:/home/jenkinch/.gradle/caches/modules-2/files-2.1/org.jmockit/jmockit/1.17-beta2/a8575ec82aa51216877c60e42914d6e090b59c4b/jmockit-1.17-beta2.jar
