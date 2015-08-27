@@ -10,3 +10,4 @@ For all things Liberty related, have a look at [wasdev.net](http://wasdev.net)
 
 ## More topics
 * [Developing LARS in Eclipse](./Developing LARS in Eclipse)
+* [Using LARS](./Using LARS: How To)
