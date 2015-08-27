@@ -3,3 +3,6 @@ One use case for LARS is to provide a mirror of parts of the WebSphere Liberty r
 * Download a zip of all the features for your version of WebSphere Liberty from [IBM Fix Central](http://www.ibm.com/support/fixcentral/swg/selectFixes?parent=ibm~WebSphere&product=ibm/WebSphere/WebSphere+Application+Server&release=All&platform=All&function=fixId&fixids=wlp-featureRepo-8.5.5*&includeSupersedes=0) (registration required)
 * Unzip to a local directory
 * Upload the features to your LARS instance using [larsClient](https://github.com/WASdev/tool.lars/blob/master/doc/LARSCLIENT.md)
+
+### Install features from LARS into a WebSphere Liberty server
+You can install features into a WebSphere Liberty using a number of tools (installUtility, WDT for Eclipse and IBM Installation Manager). For help on configuring these tools to install features from a LARS instance, please see the [Knowledge Center](https://www-01.ibm.com/support/knowledgecenter/SSD28V_8.5.5/com.ibm.websphere.wlp.core.doc/ae/twlp_inst_assets.html) docs
