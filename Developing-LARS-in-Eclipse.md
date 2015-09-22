@@ -2,64 +2,41 @@
 
 Although you can build, run and test LARS using Gradle, it's also possible to develop LARS using Eclipse. These instructions guide you through the process of creating a LARS development environment in Eclipse.
 
-* Get Eclipse IDE For Java EE Developers from
-https://www.eclipse.org/downloads/. At the time of writing, we are
-using Eclipse Luna SR1a (4.4.1a).
+* Get Eclipse IDE For Java Developers from
+http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/lunasr2. At the time of writing, we are
+using Eclipse Luna SR2 (4.4.2).
 
-* Install Gradle Integration for Eclipse from The Eclipse Marketplace. For example, for Eclipse Luna, it can be found at the following location: http://marketplace.eclipse.org/content/gradle-integration-eclipse-44
+* Install the Buildship Gradle Integration plugin for Eclipse from http://marketplace.eclipse.org/content/buildship-gradle-integration
 
-* Install the Liberty Profile Developer Tools into Eclipse. You can find the Install button on this page: https://developer.ibm.com/wasdev/downloads/liberty-profile-using-eclipse/
+* Clone the LARS git repository in Eclipse (if you haven't already cloned the repository through another method)
+  * Open the Git perspective (Window -> Open Perspective -> Other... -> Git)
+  * In the toolbar of the Git Repositories view, click the button to "Clone a git repository"
+  * Fill out the fields in the wizard
+    * The URI for the main LARS repository is https://github.com/WASdev/tool.lars.git, this will then fill in most fields for you
+    * The username and password are your github credentials. Note that if you use two-factor authentication, you will need to create a Personal Access Token and use that as your password, or use SSH keys instead.
+    * On the next page, choose to clone all branches
+    * On the next page, make a note of the destination directory, you'll need it for the next step
+    * Do not select "Import all existing Eclipse projects after clone finishes" - we need to import the projects as Gradle projects, not as existing eclipse projects.
 
 * Import the LARS projects into Eclipse: 
   * File -> Import -> Gradle -> Gradle Project
-  * Give the root directory of your tool.lars source tree
-  * Click Build Model
+  * Give the root directory of your tool.lars source tree and click Next
   * Select the root project (tool.lars) in the resulting tree to select all projects
-  * Uncheck Enable dependency management
-  * Click Finish
+  * We don't (yet) have a Gradle wrapper, so you'll need to point to an existing install or select a Specific Gradle Version and use "2.5"
+  * If you need to specify a particular version of Java, you may set the Java home directory
+  * Click Next and then Finish
 
-* Create your Liberty runtime environment
-  * Window -> Show View -> Other -> Server -> Runtime Explorer
-  * Right click in the Runtime Explorer view -> New -> Runtime Environment
-  * Either choose an existing installation or install a from an archive or repository and then click Finish
+Note: at this point you will have errors in your workspace because some dependencies are provided by the liberty installation.
 
-* Create and configure your Liberty server
-  * Windows -> Show View -> Other -> Servers -> Servers
-  * Right-click in the Servers view -> New -> Server
-  * Select WebSphere Application Server Liberty Profile
-  * Ensure that your runtime environment is selected and click Next
-  * On the next page, either select an existing server or create a new one
-  * Don't add the lars server application to the server (yet).
-  * Click Finish
-  * Ensure that your new Liberty server is a targeted runtime for the server project:
-    * Right click the *server* project -> Properties -> Targeted Runtime -> Select your new Liberty server and click OK
-* Customise your server config for LARS
-  * Expand your new server to find server.xml
-  * Delete the contents of server.xml and replace them with the contents of tool.lars/server/config/server.xml
-  * If you want to enable security:
-    * Uncomment the <basicRegistry> element in server.xml (or create your own user registry). You will ned to set appropriate password(s) for any users that you define.
-    * Uncomment the <application-bnd> element and customixe it to set user-role mappings.
+* Configure the location of liberty and mongodb on your system
+  * Switch back to the Java perspective
+  * In the package explorer, open /server/gradle.properties
+  * Set libertyRoot to point to the wlp directory of your liberty installation
+  * Set mongodExecutable to point to the mongod executable (named mongod.exe on Windows)
 
-* Add the LARS server application to your Liberty server
-  * Servers view -> Right click your server -> Add and Remove...
-  * In the list of Available applications on the left, select the *server* application
-  * Click Add and verify that the *server* application now appears in the Configured list on the right
-  * Click Finish
-  * Edit the server.xml for your server:
-    * Find the <webApplication> element and edit the location attribute to read location="server.war"
-    * Save server.xml
+* Run a Gradle refresh to pick up the changes
+  * Select all projects -> Right-click -> Gradle -> Refresh Gradle Project
 
-* Start your LARS server
-  * In the Servers view, right click your server and then click Start
-
-Assuming all of this worked, you should be able to point a web browser to http://localhost:9080/ma/v1/assets to verify that the application is running. Any changes that you make to the source code in the server project should be automatically picked up and pushed to the application running on the server.
-
-## Running the cli-client unit tests in cli-client/src/test/java
-
-If you are using the IBM JVM then a little extra work is required to make them work because they use the JMockit library. You need to edit the VM arguments to add the JMockit Java agent as follows:
-
-Run -> Run Configurations -> <the test class> -> Arguments -> VM arguments
-
-Add the following:
-
--javaagent:/home/jenkinch/.gradle/caches/modules-2/files-2.1/org.jmockit/jmockit/1.17-beta2/a8575ec82aa51216877c60e42914d6e090b59c4b/jmockit-1.17-beta2.jar
+* Build and test the code
+  * Open the Gradle Tasks view (Window -> Show view -> Other... -> Gradle -> Gradle Tasks)
+  * Double click on tool.lars/build
