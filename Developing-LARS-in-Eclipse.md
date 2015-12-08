@@ -2,6 +2,14 @@
 
 Although you can build, run and test LARS using Gradle, it's also possible to develop LARS using Eclipse. These instructions guide you through the process of creating a LARS development environment in Eclipse.
 
+Make sure you have the following prerequisites installed: (older or
+newer versions may work but this is what we've tested with)
+
+* [mongoDB v2.6](https://www.mongodb.org/downloads#previous)
+* [WAS Liberty Profile](https://developer.ibm.com/wasdev/downloads/#asset/runtimes-8.5.5-wlp-runtime).
+* [Liberty MongoDB Integration 2.0 Feature](https://developer.ibm.com/assets/wasdev/#asset/features-com.ibm.websphere.appserver.mongodb-2.0)
+* A Java 7 JDK
+
 * Get Eclipse IDE For Java Developers from
 http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/lunasr2. At the time of writing, we are
 using Eclipse Luna SR2 (4.4.2).
