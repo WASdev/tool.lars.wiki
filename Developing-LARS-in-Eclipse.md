@@ -40,7 +40,7 @@ Note: at this point you will have errors in your workspace because some dependen
 
 * Configure the location of liberty and mongodb on your system
   * Switch back to the Java perspective
-  * In the package explorer, open /server/gradle.properties
+  * In the package explorer, copy /server/gradle.properties.template to gradle.properties, and open it for editing
   * Set libertyRoot to point to the wlp directory of your liberty installation
   * Set mongodExecutable to point to the mongod executable (named mongod.exe on Windows)
 
