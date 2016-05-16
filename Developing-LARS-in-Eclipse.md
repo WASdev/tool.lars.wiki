@@ -7,7 +7,6 @@ newer versions may work but this is what we've tested with)
 * [WAS Liberty Profile](https://developer.ibm.com/wasdev/downloads/#asset/runtimes-8.5.5-wlp-runtime).
   * Your Liberty runtime must contain certain features, to make sure these are installed run:
     `bin/installUtility install cdi-1.0 servlet-3.0 mongodb-2.0 jaxrs-1.1`
-* [Liberty MongoDB Integration 2.0 Feature](https://developer.ibm.com/assets/wasdev/#asset/features-com.ibm.websphere.appserver.mongodb-2.0)
 * A Java 7 JDK
 
 Although you can build, run and test LARS using Gradle, it's also possible to develop LARS using Eclipse. These instructions guide you through the process of creating a LARS development environment in Eclipse.
