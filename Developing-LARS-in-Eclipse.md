@@ -48,4 +48,4 @@ Note: at this point you will have errors in your workspace because some dependen
 
 * Build and test the code
   * Open the Gradle Tasks view (Window -> Show view -> Other... -> Gradle -> Gradle Tasks)
-  * Double click on tool.lars/build
+  * Double click on tool.lars/build/build
