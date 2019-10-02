@@ -1,6 +1,6 @@
 # Welcome to the LARS wiki!
 
-LARS (Liberty Asset Repository Service) is repository for assets that can be installed into a WebSphere Liberty Profile application server.
+LARS (Liberty Asset Repository Service) is a repository for assets that can be installed into a WebSphere Liberty Profile application server.
 
 See [the readme](https://github.com/WASdev/tool.lars/blob/master/README.md) for setup instructions for a LARS instance.
 
