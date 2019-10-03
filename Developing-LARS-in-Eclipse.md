@@ -20,7 +20,7 @@ using Eclipse Luna SR2 (4.4.2).
   * File -> Import -> Gradle -> Gradle Project
   * Give the root directory of your tool.lars source tree and click Next
   * Select the root project (tool.lars) in the resulting tree to select all projects
-  * We don't (yet) have a Gradle wrapper, so you'll need to point to an existing install or select a Specific Gradle Version and use "2.5"
+  * We don't (yet) have a Gradle wrapper, so you'll need to point to an existing install or select a Specific Gradle Version and use "4.10.2"
   * If you need to specify a particular version of Java, you may set the Java home directory
   * Click Next and then Finish
 
