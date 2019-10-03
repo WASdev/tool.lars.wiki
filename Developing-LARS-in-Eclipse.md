@@ -1,5 +1,3 @@
-# Creating an Eclipse workspace for LARS development
-
 Although you can build, run and test LARS using Gradle, it's also possible to develop LARS using Eclipse. These instructions guide you through the process of creating a LARS development environment in Eclipse.
 
 * Get Eclipse IDE For Java Developers from
