@@ -7,7 +7,7 @@ using Eclipse Luna SR2 (4.4.2).
 * Install the Buildship Gradle Integration plugin for Eclipse from http://marketplace.eclipse.org/content/buildship-gradle-integration
 
 * Clone the LARS git repository in Eclipse (if you haven't already cloned the repository through another method)
-  * Open the Git perspective (Window -> Open Perspective -> Other... -> Git)
+  * Open the Git perspective (Window -> Show View -> Other... -> Git Repositories)
   * In the toolbar of the Git Repositories view, click the button to "Clone a git repository"
   * Fill out the fields in the wizard
     * The URI for the main LARS repository is https://github.com/WASdev/tool.lars.git, this will then fill in most fields for you
