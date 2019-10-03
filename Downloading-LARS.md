@@ -1,0 +1,7 @@
+Either download `larsServer.zip` from the [Liberty Repository](https://developer.ibm.com/wasdev/downloads/#asset/tools-Liberty_Asset_Repository_Service) or build `larsServer.zip` yourself by doing the following:
+
+* Clone this repo
+* Rename `server/gradle.properties.template` to `server/gradle.properties` and edit to point to your MongoDB and Liberty installation directories
+* Look at `test-utils/src/main/resources/config.properties` and check you are happy with the specified test ports
+* Launch Gradle to build the code, run the tests and produce the distribution archives: `gradle build dist`
+* You should now have three files in the `build/distributions` directory: `larsServer.zip`, `larsClient.zip` and `bluemixServer.zip`
