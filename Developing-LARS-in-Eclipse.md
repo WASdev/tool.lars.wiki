@@ -1,12 +1,8 @@
-_Note: Work in progress._
-
 Although you can build, run and test LARS using Gradle, it's also possible to develop LARS using Eclipse. These instructions guide you through the process of creating a LARS development environment in Eclipse.
 
-* Get Eclipse IDE For Java Developers from
-http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/lunasr2. At the time of writing, we are
-using Eclipse Luna SR2 (4.4.2).
+* Get [Eclipse IDE For Java Developers](https://www.eclipse.org/downloads/packages/release/2019-09/r/eclipse-ide-java-developers)
 
-* Install the Buildship Gradle Integration plugin for Eclipse from http://marketplace.eclipse.org/content/buildship-gradle-integration
+* Install the [Buildship Gradle Integration plugin](http://marketplace.eclipse.org/content/buildship-gradle-integration) for Eclipse
 
 * Clone the LARS git repository in Eclipse (if you haven't already cloned the repository through another method)
   * Open the Git perspective (Window -> Show View -> Other... -> Git Repositories)
