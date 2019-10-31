@@ -1,6 +1,6 @@
 To build `larsServer.zip` yourself:
 
-* Download all the [prerequisits](Prerequisits)
+* Download all the [Prerequisites](Prerequisites)
 * Clone this repo
 * Rename `server/gradle.properties.template` to `server/gradle.properties` and edit to point to your MongoDB and Liberty installation directories:
 ```libertyRoot=/Users/user/Documents/wlp```
