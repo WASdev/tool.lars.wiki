@@ -2,7 +2,7 @@
 
 ## Contents
 * [Prerequisites](Prerequisites)
-* [Installing, configuring and running LARS](Installing,-configuring-and-running-LARS)
+* [Downloading, installing, configuring and running LARS](Downloading,-installing,-configuring-and-running-LARS)
 * [Using larsClient](hUsing-larsClient)
 * [Building LARS](Building-LARS)
 * [Developing LARS in Eclipse](Developing-LARS-in-Eclipse)
