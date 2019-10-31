@@ -1,7 +1,10 @@
-
 LARS is a Java EE application running on top of Liberty and can be
 configured like any other Liberty application. When LARS is installed,
 it creates a new Liberty server called `larsServer`.
+
+Either download `larsServer.zip` from the [Liberty Repository](https://developer.ibm.com/wasdev/downloads/#asset/tools-Liberty_Asset_Repository_Service) or build it yourself following the instructions in [Building](Building)
+
+Download and install the [Prerequisits](Prerequisits)
 
 Unzip `larsServer.zip` into the `wlp/usr/` directory of an existing Liberty 19.0.0.9 (or newer) runtime.
 
