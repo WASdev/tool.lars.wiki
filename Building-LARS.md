@@ -9,3 +9,5 @@ To build `larsServer.zip` yourself:
 * Look at `test-utils/src/main/resources/config.properties` and check you are happy with the specified test ports
 * Launch Gradle to build the code, run the tests and produce the distribution archives: `gradle build dist`
 * You should now have three files in the `build/distributions` directory: `larsServer.zip`, `larsClient.zip` and `bluemixServer.zip`
+
+Now `larsServer.zip` can be [installed, configured and started](Downloading,-installing,-configuring-and-running-LARS#install-lars-into-liberty)
