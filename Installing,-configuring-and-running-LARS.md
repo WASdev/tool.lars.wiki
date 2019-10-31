@@ -4,7 +4,7 @@ it creates a new Liberty server called `larsServer`.
 
 ## Download or Build larsServer.zip
 
-Either download `larsServer.zip` from the [Liberty Repository](https://developer.ibm.com/wasdev/downloads/#asset/tools-Liberty_Asset_Repository_Service) or build it yourself following the instructions in [Building-LARS](Building LARS)
+Either download `larsServer.zip` from the [Liberty Repository](https://developer.ibm.com/wasdev/downloads/#asset/tools-Liberty_Asset_Repository_Service) or build it yourself following the instructions in [Building LARS](Building-LARS)
 
 Download and install the [Prerequisites](Prerequisites)
 
