@@ -6,5 +6,5 @@
 
 ## To build LARS you will additionally require
 
-* [Gradle v4.10.2](https://gradle.org/releases/)
+* [Gradle v4.10.x](https://gradle.org/releases/) (Note: This Wiki assumes you have added Gradle to your PATH)
 * Your Liberty runtime must contain the following features which can be installed using `installUtility` as follows: `bin/installUtility install cdi-1.0 servlet-3.0 passwordUtilities-1.0 jaxrs-1.1`
