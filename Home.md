@@ -8,4 +8,4 @@
 * [Developing LARS in Eclipse](Developing-LARS-in-Eclipse)
 * [Using LARS as an on-site mirror for WebSphere Liberty features](Using-LARS-with-WebSphere-Liberty)
 
-For all things Liberty, check out [wasdev.net](http://wasdev.net)
+For all things Liberty, check out [Wasdev](http://wasdev.net) and [Open Liberty](https://openliberty.io/)
